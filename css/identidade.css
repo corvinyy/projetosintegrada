@@ -1,0 +1,76 @@
+/* =====================================================
+   Identidade visual da PCI
+   Elementos tirados do próprio logo, para quem abrir o
+   site reconhecer a PCI na hora:
+   - as cores dos anéis (vinho escuro e vermelho);
+   - os dois anéis entrelaçados, como marca d'água;
+   - as barras inclinadas que fecham o logo.
+   Carregado em todas as páginas (importado por dark.css).
+   ===================================================== */
+:root{
+  --pci-vinho:#540a09;
+  --pci-terracota:#b03831;
+  --pci-rubi:#c8201e;
+  --pci-faixa:linear-gradient(90deg,#540a09 0%,#8e1a14 45%,#c8201e 100%);
+  --pci-logo:url("/assets/logos/PCI-logo-vermelha.png");
+}
+::selection{background:#c8201e;color:#fff}
+html{accent-color:#c8201e}
+
+/* 1. Faixa com o degradê do logo embaixo do menu, em todas as páginas */
+header::after,.site-header::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:3px;background:var(--pci-faixa);pointer-events:none}
+
+/* 2. Os anéis do logo como marca d'água no topo de cada página */
+main>section:first-of-type,main.politica,main.erro{position:relative;isolation:isolate;overflow:hidden}
+main>section:first-of-type::before,main.politica::before,main.erro::before{
+  content:"";position:absolute;z-index:-1;pointer-events:none;
+  width:min(760px,64vw);aspect-ratio:1396/1074;right:-260px;top:50%;
+  transform:translateY(-46%) rotate(-8deg);
+  background:var(--pci-logo) center/contain no-repeat;opacity:.075}
+html[data-theme="dark"] main>section:first-of-type::before,
+html[data-theme="dark"] main.politica::before,
+html[data-theme="dark"] main.erro::before{opacity:.14}
+
+/* 3. A barra inclinada do logo como marcador dos títulos */
+.eyebrow::before,.section-index::before{
+  content:"";display:inline-block;vertical-align:middle;
+  width:28px;height:7px;margin:-2px 10px 0 0;border-radius:0;
+  background:var(--pci-faixa);clip-path:polygon(0 0,76% 0,100% 100%,0 100%)}
+.hero-solo .eyebrow::before{width:22px;height:6px;border-radius:0}
+
+/* 4. Destaques dos títulos com o degradê dos anéis */
+h1 .hl,h2 .hl,h1 em{
+  background:linear-gradient(90deg,#8e1a14 0%,#c8201e 70%);
+  -webkit-background-clip:text;background-clip:text;color:transparent}
+html[data-theme="dark"] h1 .hl,html[data-theme="dark"] h2 .hl,html[data-theme="dark"] h1 em{
+  background:linear-gradient(90deg,#e0484a 0%,#ff7a72 100%);-webkit-background-clip:text;background-clip:text}
+.cta-final h2 .hl{background:none;color:#fff}
+
+/* 5. Faixas vermelhas com o degradê do logo (vinho → vermelho) */
+.stats,.cta-final,.cta-grid{background:var(--pci-faixa)}
+.stats{position:relative;overflow:hidden;isolation:isolate}
+.stats::before,.cta-final::after,.cta-grid::after{
+  content:"";position:absolute;z-index:-1;pointer-events:none;
+  width:420px;aspect-ratio:1396/1074;right:-60px;top:50%;transform:translateY(-50%) rotate(-8deg);
+  background:var(--pci-logo) center/contain no-repeat;filter:brightness(0) invert(1);opacity:.08}
+.cta-final,.cta-grid{position:relative;overflow:hidden;isolation:isolate}
+.cta-final>*{z-index:1}
+
+/* 6. Cartões: a barra do logo aparece no topo ao passar o mouse */
+.solution-card,.case,.fp-card,.partner{position:relative;overflow:hidden}
+.solution-card::after,.fp-card::after{
+  content:"";position:absolute;left:0;top:0;height:4px;width:0;
+  background:var(--pci-faixa);transition:width .35s ease}
+.solution-card:hover::after,.fp-card:hover::after{width:100%}
+
+/* 7. Rodapé: faixa do logo no topo e anéis discretos ao fundo */
+footer{position:relative;overflow:hidden;isolation:isolate}
+footer::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:var(--pci-faixa)}
+footer::after{content:"";position:absolute;z-index:-1;pointer-events:none;
+  width:520px;aspect-ratio:1396/1074;right:-80px;bottom:-120px;transform:rotate(-8deg);
+  background:var(--pci-logo) center/contain no-repeat;opacity:.07}
+
+@media(max-width:700px){
+  main>section:first-of-type::before,main.politica::before,main.erro::before{width:420px;right:-180px;opacity:.06}
+  .stats::before,.cta-final::after,.cta-grid::after{width:300px;right:-120px}
+}
