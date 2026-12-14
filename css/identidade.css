@@ -1,3 +1,4 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap");
 /* =====================================================
    Identidade visual da PCI
    Elementos tirados do próprio logo, para quem abrir o
@@ -7,6 +8,12 @@
    - as barras inclinadas que fecham o logo.
    Carregado em todas as páginas (importado por dark.css).
    ===================================================== */
+/* 0. Tipografia própria da PCI: Sora nos títulos e números, Manrope no texto */
+html body{font-family:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif}
+html body :is(h1,h2,h3,.num,.feature-title,.logo-mono,.fp-num,.erro-num,.numeros-grid strong,.timeline-num){font-family:"Sora","Manrope",system-ui,sans-serif;letter-spacing:-.025em}
+html body :is(button,input,select,textarea){font-family:inherit}
+footer .foot-grid h2{font-family:"Manrope",system-ui,sans-serif;letter-spacing:.08em}
+
 :root{
   --pci-vinho:#540a09;
   --pci-terracota:#b03831;
