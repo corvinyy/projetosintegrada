@@ -96,19 +96,7 @@ header{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(251,250,2
   .mvv-red .valores-grid{margin-top:20px}
   .mvv-red .valor-item{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);color:#fff;border-radius:14px;padding:22px;text-align:center;font-weight:700;cursor:default}
   .mvv-red .valor-item:hover{background:#fff;color:var(--primary);border-color:#fff;transform:translateY(-4px)}
-  .direx-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:40px}
-  .direx-card{text-align:center}
-  .direx-card img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top center;border-radius:14px;margin-bottom:16px}
-  .direx-card .nome{font-weight:700;font-size:1.05rem}
-  .direx-card .cargo{color:var(--text-soft);font-size:.9rem}
-
-  /* Presidente em destaque acima, diretores abaixo */
-  .presex-wrap{display:flex;justify-content:center;margin-top:40px;margin-bottom:34px}
-  .presex-card{max-width:260px;width:100%}
-  .presex-card img{aspect-ratio:1/1;object-position:top center;box-shadow:0 14px 34px rgba(196,0,1,.18)}
-  .presex-card .nome{font-size:1.25rem}
-  .presex-card .cargo{color:var(--primary);font-weight:700;font-size:1rem}
-  @media(max-width:760px){.quem-grid,.mvv-grid{grid-template-columns:1fr}.direx-grid{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:760px){.quem-grid,.mvv-grid{grid-template-columns:1fr}}
 
 .btn-whatsapp{display:inline-flex;align-items:center;gap:10px;background:var(--primary);color:#fff;font-weight:700;border-radius:50px;text-decoration:none;box-shadow:0 6px 16px rgba(196,0,1,.30);transition:transform .2s,box-shadow .2s}
 .btn-whatsapp:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(196,0,1,.40);background:var(--primary-dark)}
@@ -190,26 +178,6 @@ header{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(251,250,2
         <div class="valor-item">Vai lá e faz</div>
         <div class="valor-item">Sangue no olho</div>
         <div class="valor-item">Always in beta</div>
-      </div>
-    </div>
-  </section>
-  <section class="section alt" id="direx">
-    <div class="container">
-      <div class="head-block">
-        <div class="eyebrow">Bastidores 2026</div>
-        <h2>Nossa diretoria</h2>
-      </div>
-      <div class="presex-wrap">
-        <div class="direx-card presex-card">
-          <img src="/assets/imgs/DIREX/presex.jpg" alt="Pedro Mallab">
-          <div class="nome">Pedro Mallab</div>
-          <div class="cargo">Presidente Executivo</div>
-        </div>
-      </div>
-      <div class="direx-grid">
-        <div class="direx-card"><img src="/assets/imgs/DIREX/direx_gg.jpg" alt="Gabriel Vettore"><div class="nome">Gabriel Vettore</div><div class="cargo">Diretor de Gente e Gestão</div></div>
-        <div class="direx-card"><img src="/assets/imgs/DIREX/Direx_proconsult.jpg" alt="Marianna Amaral"><div class="nome">Marianna Amaral</div><div class="cargo">Diretora de Projetos</div></div>
-        <div class="direx-card"><img src="/assets/imgs/DIREX/direx_agn.jpg" alt="Davi Albuquerque"><div class="nome">Davi Albuquerque</div><div class="cargo">Diretor de Negócios</div></div>
       </div>
     </div>
   </section>
