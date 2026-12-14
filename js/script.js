@@ -112,9 +112,9 @@ if (typeof slides !== 'undefined' && slides && slides.length) {
     setInterval(proximoSlide, 6000);
 }
 
-/* (GERAL) Anos de mercado: atualiza sozinho a cada ano (2026 = 26 anos) */
+/* (GERAL) Anos de mercado: atualiza sozinho a cada ano (fundada em 1999; 2026 = 27 anos) */
 document.querySelectorAll('[data-anos]').forEach(function (el) {
-    el.textContent = new Date().getFullYear() - 2000;
+    el.textContent = new Date().getFullYear() - 1999;
 });
 
 /* (GERAL) BOTAO VOLTAR AO TOPO */
