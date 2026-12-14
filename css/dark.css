@@ -1,0 +1,86 @@
+/* =====================================================
+   Modo noturno da PCI
+   Ativado pelo botão de lua no topo (js/theme.js), que
+   coloca data-theme="dark" na tag <html>.
+   Paleta: fundo escuro puxado para o vinho da marca.
+   ===================================================== */
+html[data-theme="dark"]{
+  --bg:#120a0c;
+  --muted:#1d1014;
+  --text:#f4eeee;
+  --text-soft:rgba(244,238,238,.72);
+  --border:#3a2228;
+  --primary:#d7323b;
+  --primary-dark:#a5121d;
+  --surface:#1b0f12;
+  --vinho:#5c0a14;
+  color-scheme:dark;
+}
+html[data-theme="dark"] body{background:var(--bg);color:var(--text)}
+
+/* Cabeçalho e menus */
+html[data-theme="dark"] header,
+html[data-theme="dark"] .site-header{background:rgba(18,10,12,.88);border-bottom-color:var(--border)}
+html[data-theme="dark"] .servicos-menu,
+html[data-theme="dark"] .nav-links{background:var(--surface);border-color:var(--border);box-shadow:0 18px 40px rgba(0,0,0,.5)}
+html[data-theme="dark"] .servicos-menu a{color:var(--text)}
+html[data-theme="dark"] .servicos-menu a:hover{background:#2a151a}
+
+/* Cartões e superfícies claras */
+html[data-theme="dark"] .solution-card,
+html[data-theme="dark"] .partner,
+html[data-theme="dark"] .case,
+html[data-theme="dark"] .case-card,
+html[data-theme="dark"] .depo-card,
+html[data-theme="dark"] .card,
+html[data-theme="dark"] .stat-card,
+html[data-theme="dark"] .deliverable-card,
+html[data-theme="dark"] .challenge-card,
+html[data-theme="dark"] .hero-solo .eyebrow,
+html[data-theme="dark"] .hero-cta .btn-outline{background:var(--surface);border-color:var(--border);color:var(--text)}
+html[data-theme="dark"] .solution-card:hover,
+html[data-theme="dark"] .partner:hover,
+html[data-theme="dark"] .case:hover{box-shadow:0 18px 40px rgba(0,0,0,.45);border-color:rgba(215,50,59,.5)}
+html[data-theme="dark"] .case-featured{background:linear-gradient(135deg,#1f0f13 0%,#2c0e16 100%);border-color:rgba(215,50,59,.4)}
+html[data-theme="dark"] .challenge-card--lg{background:#2a0d14;border-color:#4a1520}
+html[data-theme="dark"] .hero-cta .btn-outline img{filter:brightness(0) invert(1);opacity:.85}
+html[data-theme="dark"] .btn-outline:hover{border-color:var(--primary);color:#fff}
+
+/* Seções */
+html[data-theme="dark"] .section.alt{background:#170c0f}
+html[data-theme="dark"] .hero{background:
+    radial-gradient(ellipse 60% 55% at 50% 0%,rgba(150,12,28,.35),transparent 70%),
+    radial-gradient(circle at 1px 1px,rgba(255,255,255,.05) 1px,transparent 0) 0 0/26px 26px}
+html[data-theme="dark"] .stats{background:linear-gradient(120deg,#3d0710 0%,#6e0b17 55%,#9a0e1c 100%)}
+html[data-theme="dark"] .cta-final,
+html[data-theme="dark"] .cta-grid{background:linear-gradient(135deg,#3d0710 0%,#6e0b17 55%,#9a0e1c 100%);box-shadow:0 24px 60px rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.06)}
+html[data-theme="dark"] .mvv-red{background:linear-gradient(135deg,#3d0710 0%,#6e0b17 60%,#8c0d1a 100%)}
+
+/* Ícones e desenhos que eram pretos */
+html[data-theme="dark"] #localizacao .map-info p img{filter:brightness(0) invert(1)}
+html[data-theme="dark"] #localizacao .map-frame iframe{filter:invert(.9) hue-rotate(180deg) saturate(.7)}
+html[data-theme="dark"] svg [stroke="#171717"]{stroke:var(--text)}
+html[data-theme="dark"] svg [fill="#171717"]{fill:var(--text)}
+html[data-theme="dark"] svg [stroke="#e7e5e4"]{stroke:var(--border)}
+
+/* Rodapé */
+html[data-theme="dark"] footer{background:#0b0607;border-top:1px solid var(--border)}
+
+/* Botão de alternar tema (vale para os dois modos) */
+.nav-actions{display:flex;align-items:center;gap:12px}
+.theme-toggle{width:42px;height:42px;flex:none;border-radius:50%;border:1px solid var(--border,#e7e5e4);background:transparent;color:var(--text,#171717);display:inline-flex;align-items:center;justify-content:center;cursor:pointer;transition:border-color .2s,color .2s,transform .2s,background .2s}
+.theme-toggle:hover{border-color:var(--primary,#c40001);color:var(--primary,#c40001);transform:rotate(-12deg)}
+.theme-toggle svg{width:20px;height:20px}
+.theme-toggle .ico-sol{display:none}
+html[data-theme="dark"] .theme-toggle .ico-lua{display:none}
+html[data-theme="dark"] .theme-toggle .ico-sol{display:block}
+html[data-theme="dark"] .theme-toggle{background:#1f0f13}
+html.tema-anim body, html.tema-anim header, html.tema-anim .site-header, html.tema-anim .section,
+html.tema-anim .solution-card, html.tema-anim .partner, html.tema-anim .case{transition:background-color .35s ease,color .35s ease,border-color .35s ease}
+
+/* Celular: o botão de contato do topo some (o botão verde do WhatsApp continua),
+   para caber logo + tema + menu sem apertar */
+@media(max-width:600px){
+  .nav-actions .btn-whatsapp{display:none}
+  .theme-toggle{width:38px;height:38px}
+}
