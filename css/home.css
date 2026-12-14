@@ -26,9 +26,12 @@
 .hero-pci-visual .aneis{position:absolute;left:50%;top:50%;width:64%;transform:translate(-50%,-50%);filter:drop-shadow(0 14px 22px rgba(84,10,9,.18))}
 .frente{position:absolute;display:flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--border);border-radius:14px;padding:10px 14px;font-weight:700;font-size:.88rem;box-shadow:0 12px 30px rgba(0,0,0,.08);white-space:nowrap}
 .frente i{width:10px;height:10px;border-radius:50%;flex:none}
-.frente-1{left:-6%;top:12%}  .frente-1 i{background:#540a09}
-.frente-2{right:-8%;top:46%} .frente-2 i{background:#b03831}
-.frente-3{left:4%;bottom:6%} .frente-3 i{background:#c8201e}
+.frente-1{left:-4%;top:4%}    .frente-1 i{background:#540a09}
+.frente-5{right:-4%;top:16%}  .frente-5 i{background:#b03831}
+.frente-2{right:-12%;top:50%} .frente-2 i{background:#c8201e}
+.frente-6{left:-8%;top:40%}   .frente-6 i{background:#c8201e}
+.frente-4{left:-10%;bottom:14%} .frente-4 i{background:#b03831}
+.frente-3{right:2%;bottom:2%} .frente-3 i{background:#540a09}
 .integrada{position:absolute;right:2%;bottom:16%;font-size:.72rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--primary)}
 
 /* ---------- Números ---------- */
@@ -64,6 +67,7 @@ html[data-theme="dark"] .hero-pci-visual::before{background:radial-gradient(circ
 html[data-theme="dark"] .numeros-grid .numero strong{background:linear-gradient(90deg,#e0484a,#ff7a72);-webkit-background-clip:text;background-clip:text}
 html[data-theme="dark"] #solucoes .solution-card::before,html[data-theme="dark"] .integrada{color:#ee5b62}
 html[data-theme="dark"] #solucoes .solution-card:hover{background:rgba(238,91,98,.05)}
+html[data-theme="dark"] .frente-1 i,html[data-theme="dark"] .frente-3 i{background:#e0484a}
 
 /* ---------- Celular ---------- */
 @media(max-width:900px){
@@ -84,7 +88,7 @@ html[data-theme="dark"] #solucoes .solution-card:hover{background:rgba(238,91,98
   .selo-pci{font-size:.74rem;padding:6px 12px 6px 6px;gap:8px}
   .selo-pci b{font-size:.66rem;padding:4px 8px}
   .numeros-grid .numero span{font-size:.78rem}
-  .frente-1{left:-2%} .frente-2{right:-2%}
+  .frente-1{left:0} .frente-2{right:-4%} .frente-4{left:-4%} .frente-5{right:0} .frente-6{left:-4%}
   .numeros-grid .numero strong{font-size:1.7rem}
   #solucoes .solution-card{grid-template-columns:42px 1fr 36px;column-gap:12px}
   #solucoes .solution-card .solution-link{width:36px;height:36px}
