@@ -31,12 +31,12 @@ html[data-theme="dark"] main>section:first-of-type::before,
 html[data-theme="dark"] main.politica::before,
 html[data-theme="dark"] main.erro::before{opacity:.14}
 
-/* 3. A barra inclinada do logo como marcador dos títulos */
+/* 3. Marcador dos títulos: tracinho fino com o degradê do logo */
 .eyebrow::before,.section-index::before{
   content:"";display:inline-block;vertical-align:middle;
-  width:28px;height:7px;margin:-2px 10px 0 0;border-radius:0;
-  background:var(--pci-faixa);clip-path:polygon(0 0,76% 0,100% 100%,0 100%)}
-.hero-solo .eyebrow::before{width:22px;height:6px;border-radius:0}
+  width:22px;height:2px;margin:-2px 10px 0 0;border-radius:2px;
+  background:var(--pci-faixa)}
+.hero-solo .eyebrow::before{width:8px;height:8px;border-radius:50%}
 
 /* 4. Destaques dos títulos com o degradê dos anéis */
 h1 .hl,h2 .hl,h1 em{
