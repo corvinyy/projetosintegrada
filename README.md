@@ -151,7 +151,7 @@ Resumo do que mudou, para quem for mexer no site depois:
 - Toda página deve carregar, no fim do `<head>`: `/css/refinamento.css` (quando usar o visual institucional), `/css/dark.css`, `/js/theme.js` e `/js/tracking.js`.
 - O número de WhatsApp aparece em vários arquivos (`556181054222`). Quando a PCI tiver o número comercial, troque em todos (busque por `556181054222`).
 - As páginas `pages/negocios/` e `pages/marketing/` ainda são cópias da de Mapeamento: estão com `noindex`, fora do sitemap e fora do menu até ganharem conteúdo próprio.
-- O "26 anos" da home é calculado sozinho em `js/script.js`; o ano do rodapé também.
+- O "27 anos" da home é calculado sozinho em `js/script.js`; o ano do rodapé também.
 
 ---
 
