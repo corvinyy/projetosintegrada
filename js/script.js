@@ -126,3 +126,39 @@ if (scrollBtn) {
     });
 }
 
+/* (HOME) Formulário de contato: monta a mensagem e abre o WhatsApp ou o e-mail.
+   Não envia nada para servidor nenhum. */
+(function () {
+    var form = document.querySelector('[data-contato-form]');
+    if (!form) { return; }
+    var WHATSAPP = '556181054222';
+    var EMAIL = 'negocios@projetosintegrada.com.br';
+
+    function campo(id) {
+        var el = form.querySelector('#' + id);
+        return el ? el.value.trim() : '';
+    }
+    function mensagem() {
+        var linhas = ['Olá! Vim pelo site da PCI.', 'Nome: ' + campo('ct-nome')];
+        if (campo('ct-empresa')) { linhas.push('Empresa: ' + campo('ct-empresa')); }
+        linhas.push('Procuro: ' + campo('ct-interesse'));
+        if (campo('ct-msg')) { linhas.push('Meu desafio: ' + campo('ct-msg')); }
+        return linhas.join('\n');
+    }
+    function enviar(via) {
+        if (!form.reportValidity()) { return; }
+        if (typeof window.pciRegistrarContato === 'function') {
+            window.pciRegistrarContato({ metodo: 'formulario_' + via, pagina: location.pathname, local: 'formulario' });
+        }
+        var texto = mensagem();
+        if (via === 'email') {
+            window.location.href = 'mailto:' + EMAIL + '?subject=' + encodeURIComponent('Contato pelo site') + '&body=' + encodeURIComponent(texto);
+        } else {
+            window.open('https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(texto), '_blank', 'noopener');
+        }
+    }
+    form.addEventListener('submit', function (e) { e.preventDefault(); enviar('whatsapp'); });
+    var botaoEmail = form.querySelector('[data-via="email"]');
+    if (botaoEmail) { botaoEmail.addEventListener('click', function () { enviar('email'); }); }
+})();
+
