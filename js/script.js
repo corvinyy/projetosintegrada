@@ -112,6 +112,11 @@ if (typeof slides !== 'undefined' && slides && slides.length) {
     setInterval(proximoSlide, 6000);
 }
 
+/* (GERAL) Anos de mercado: atualiza sozinho a cada ano (2026 = 26 anos) */
+document.querySelectorAll('[data-anos]').forEach(function (el) {
+    el.textContent = new Date().getFullYear() - 2000;
+});
+
 /* (GERAL) BOTAO VOLTAR AO TOPO */
 const scrollBtn = document.querySelector('.scroll');
 if (scrollBtn) {
