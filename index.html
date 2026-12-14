@@ -21,8 +21,10 @@
 <meta property="og:title" content="Projetos Consultoria Integrada - Empresa Júnior">
 <meta property="og:description" content="A Projetos Consultoria Integrada é a empresa júnior do CEUB. Há 26 anos entregando consultoria empresarial, marketing, engenharia e arquitetura.">
 <meta property="og:url" content="https://projetosintegrada.com.br/">
-<meta property="og:image" content="https://projetosintegrada.com.br/assets/logos/PCI-logo-vermelha.png">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://projetosintegrada.com.br/assets/og-pci.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="A Projetos Consultoria Integrada é a empresa júnior do CEUB. Há 26 anos entregando consultoria empresarial, marketing, engenharia e arquitetura.">
 <link rel="icon" href="/assets/logos/PCI-logo-vermelha.png" type="image/png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -31,8 +33,10 @@
 <link rel="stylesheet" href="/css/style.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Projetos Consultoria Integrada", "alternateName": "PCI", "url": "https://projetosintegrada.com.br/", "logo": "https://projetosintegrada.com.br/assets/logos/PCI-logo-vermelha.png", "foundingDate": "1999", "email": "negocios@projetosintegrada.com.br", "telephone": "+55-61-8105-4222", "address": {"@type": "PostalAddress", "streetAddress": "SEPN 707/907, CEUB - Asa Norte, Bloco 2, Sala 2311", "addressLocality": "Brasília", "addressRegion": "DF", "postalCode": "70790-075", "addressCountry": "BR"}, "sameAs": ["https://www.instagram.com/projetosintegrada/"]}</script>
 
+<link rel="stylesheet" href="/css/refinamento.css">
 <link rel="stylesheet" href="/css/dark.css">
 <script src="/js/theme.js"></script>
+<script src="/js/tracking.js" defer></script>
 </head>
 <body>
 <header>
@@ -195,10 +199,41 @@
   </div>
 </section>
 <section class="section" id="contato">
-  <div class="cta-final">
+  <div class="cta-final cta-com-form">
+   <div class="cta-texto">
     <h2>O próximo passo da sua empresa <span class="hl">começa aqui.</span></h2>
-    <p>Converse com nossa equipe e vamos entender o momento do seu negócio e construir o melhor caminho para o seu crescimento. </p>
+    <p>Converse com nossa equipe e vamos entender o momento do seu negócio e construir o melhor caminho para o seu crescimento. Preencha o formulário ou fale direto com a gente.</p>
     <a href="https://wa.me/556181054222?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20um%20diagn%C3%B3stico" target="_blank" rel="noopener" class="btn"><svg class="wa-ico" viewBox="0 0 32 32" width="20" height="20" fill="#25D366" aria-hidden="true" focusable="false"><path d="M16.04 4C9.93 4 4.98 8.95 4.98 15.06c0 1.95.51 3.86 1.49 5.55L4.9 27.2l6.74-1.54a11.05 11.05 0 0 0 4.4.92h.01c6.11 0 11.06-4.95 11.06-11.06C27.11 8.95 22.15 4 16.04 4Zm0 20.02h-.01c-1.39 0-2.76-.37-3.96-1.08l-.28-.17-2.95.67.7-2.87-.18-.29a8.86 8.86 0 0 1-1.37-4.95c0-4.92 4.01-8.93 8.94-8.93 2.39 0 4.63.93 6.32 2.62a8.86 8.86 0 0 1 2.61 6.32c0 4.93-4.01 8.95-8.92 8.95Zm5.06-6.69c-.27-.14-1.64-.81-1.89-.9-.25-.09-.44-.14-.62.14-.18.27-.71.9-.87 1.08-.16.18-.32.2-.59.07-.27-.14-1.17-.43-2.23-1.37-.82-.73-1.38-1.64-1.54-1.91-.16-.27-.02-.42.12-.55.12-.12.27-.32.41-.48.14-.16.18-.27.27-.45.09-.18.05-.34-.02-.48-.07-.14-.62-1.49-.85-2.04-.22-.53-.45-.46-.62-.47l-.53-.01c-.18 0-.48.07-.73.34-.25.27-.96.94-.96 2.29 0 1.35.98 2.65 1.12 2.83.14.18 1.93 2.95 4.68 4.13.65.28 1.16.45 1.56.58.66.21 1.25.18 1.72.11.52-.08 1.64-.67 1.87-1.32.23-.65.23-1.2.16-1.32-.07-.12-.25-.18-.52-.32Z"/></svg> Fale Conosco</a>
+   </div>
+    <form class="contato-form" data-contato-form novalidate>
+      <div class="form-duas">
+        <div>
+          <label for="ct-nome">Seu nome</label>
+          <input type="text" id="ct-nome" placeholder="Ex.: Ana Souza" autocomplete="name" required>
+        </div>
+        <div>
+          <label for="ct-empresa">Empresa</label>
+          <input type="text" id="ct-empresa" placeholder="Nome da empresa" autocomplete="organization">
+        </div>
+      </div>
+      <div>
+        <label for="ct-interesse">O que você procura</label>
+        <select id="ct-interesse">
+          <option>Consultoria empresarial</option>
+          <option>Engenharia e arquitetura</option>
+          <option>Ainda não sei, quero conversar</option>
+        </select>
+      </div>
+      <div>
+        <label for="ct-msg">Conte um pouco do seu desafio</label>
+        <textarea id="ct-msg" rows="3" placeholder="Ex.: quero organizar os processos da minha loja"></textarea>
+      </div>
+      <div class="form-botoes">
+        <button type="submit" class="btn">Enviar pelo WhatsApp</button>
+        <button type="button" class="btn btn-email" data-via="email">Enviar por e-mail</button>
+      </div>
+      <p class="form-nota">Ao enviar, abrimos o WhatsApp ou o seu e-mail com a mensagem pronta. Nada fica salvo no site.</p>
+    </form>
   </div>
 </section>
 </main>
