@@ -84,3 +84,12 @@ html.tema-anim .solution-card, html.tema-anim .partner, html.tema-anim .case{tra
   .nav-actions .btn-whatsapp{display:none}
   .theme-toggle{width:38px;height:38px}
 }
+
+/* Acessibilidade */
+/* Contorno visível em quem navega pelo teclado (vale para os dois modos) */
+:focus-visible{outline:3px solid #c40001;outline-offset:3px;border-radius:4px}
+html[data-theme="dark"] :focus-visible{outline-color:#ee5b62}
+/* No escuro, textos pequenos em vermelho usam um tom mais claro para dar leitura */
+html[data-theme="dark"] :is(.eyebrow,.solution-link,.case .author,.section-index,.case-card cite,.politica a,.nav-links a.active,.nav-links a:hover,.servicos-menu a:hover,.main-nav a:hover){color:#ee5b62}
+html[data-theme="dark"] .section--tint{background:#170c0f}
+html[data-theme="dark"] .cta-band{background:#a5121d}
