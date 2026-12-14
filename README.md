@@ -92,19 +92,21 @@ PCI-SITE/
 ### 🧩 Páginas
 
 - Início: Apresentação da empresa e navegação principal
-- Sobre Nós: Informações sobre a história, MVV e Diretoria
+- Sobre Nós: Informações sobre a história e MVV
 - Serviços:
     ○ Consultoria: Lista de soluções de consultorias;
     ○ Arquitetura: Lista de soluções de arquitetura.
 - Parceiros: Lista de parceiros da PCI
 - Cases: Cases de sucesso e depoimentos
+- Faça parte da PCI: processo seletivo
 
 ---
 ### 💡 CURIOSIDADES
 - Site totalmente responsivo
 - Botão de Whatsapp conectado ao contato da empresa com mensagem automática
 - Botão para voltar ao topo da página
-- Carrosseís de imagens
+- Modo noturno
+- Formulário de contato que abre o WhatsApp ou o e-mail
 - Botão de cartela de serviços
 - Localizaçção da empresa  no Google Maps 
 
@@ -131,10 +133,32 @@ cd projetosintegrada
 
 ---
 
+### 🆕 Atualizações de dezembro/2026
+
+Resumo do que mudou, para quem for mexer no site depois:
+
+**Arquivos novos**
+- `css/identidade.css`: identidade visual da PCI (anéis do logo como marca d'água, barras inclinadas nos títulos, degradê vinho → vermelho). É carregado por `dark.css`, então vale para todas as páginas.
+- `css/refinamento.css`: acabamento compartilhado (cartões, faixas, chamada final, formulário de contato). Usado pela home e por Sobre, Serviços, Arquitetura, Cases, Parceiros, Faça parte, Privacidade e 404.
+- `css/dark.css` + `js/theme.js`: modo noturno. O botão de lua/sol é criado pelo `theme.js` no topo de todas as páginas e a escolha fica salva no navegador.
+- `js/tracking.js`: registra um evento `contato` a cada clique em WhatsApp, telefone, e-mail ou formulário. Para ver num painel, cole o ID do Google Analytics 4 (`G-...`) na variável `GA4_ID`.
+- `pages/faca-parte/`: página do processo seletivo. Quando o PS abrir, troque o bloco marcado com `data-ps-status` pelas datas e pelo link de inscrição.
+- `pages/privacidade/`: rascunho da Política de Privacidade. Está com `noindex` e sem link no site até ser revisado; depois de aprovado, tire o `noindex` e coloque o link no rodapé (`js/footer.js`).
+- `404.html`: página de erro com a cara da PCI.
+- `assets/og-pci.jpg`, `assets/favicon-32.png`, `assets/apple-touch-icon.png`: imagem de prévia de links e ícones.
+
+**Para lembrar**
+- Toda página deve carregar, no fim do `<head>`: `/css/refinamento.css` (quando usar o visual institucional), `/css/dark.css`, `/js/theme.js` e `/js/tracking.js`.
+- O número de WhatsApp aparece em vários arquivos (`556181054222`). Quando a PCI tiver o número comercial, troque em todos (busque por `556181054222`).
+- As páginas `pages/negocios/` e `pages/marketing/` ainda são cópias da de Mapeamento: estão com `noindex`, fora do sitemap e fora do menu até ganharem conteúdo próprio.
+- O "26 anos" da home é calculado sozinho em `js/script.js`; o ano do rodapé também.
+
+---
+
 ### 📫 Contato
 
 - 🌐 Site: https://projetosintegrada.com.br/
-- 📞 Telefone: (61) 99853-8516
+- 📞 Telefone: (61) 8105-4222
 - 📧 E-mail: negocios@projetosintegrada.com.br
 - 📍 Localização: SEPN 707/907, Ceub - Asa Norte, Bloco 2, Sala 2311 CEP: 70790-075
 
