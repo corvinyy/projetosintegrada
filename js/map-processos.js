@@ -6,7 +6,7 @@ document.documentElement.classList.add("js-ready");
  * para não precisar caçar strings espalhadas pelo código.
  */
 const PCI_CONFIG = {
-  whatsappNumber: "5561998538516",
+  whatsappNumber: "556181054222",
   whatsappDefaultMessage: "Gostaria de agendar um diagnóstico de Mapeamento de Processos."
 };
 
