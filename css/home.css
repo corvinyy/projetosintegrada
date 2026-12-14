@@ -1,0 +1,91 @@
+/* =====================================================
+   Página inicial: layout próprio da PCI
+   (topo em duas colunas com os anéis do logo, números
+   soltos e lista numerada de desafios)
+   ===================================================== */
+
+/* ---------- Topo ---------- */
+.hero.hero-pci{padding:150px 0 90px}
+.hero-pci-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:48px;align-items:center;position:relative;z-index:1}
+.hero-pci h1{font-size:clamp(2.3rem,4.6vw,3.7rem);line-height:1.08;margin-bottom:22px}
+.hero-pci .lead{max-width:560px;margin-bottom:32px}
+.hero-pci .hero-cta{justify-content:flex-start}
+.selo-pci{display:inline-flex;align-items:center;gap:10px;font-size:.82rem;font-weight:700;color:var(--text);background:#fff;border:1px solid var(--border);border-radius:999px;padding:7px 16px 7px 7px;margin-bottom:22px;box-shadow:0 4px 14px rgba(0,0,0,.04)}
+.selo-pci b{white-space:nowrap;background:var(--pci-faixa,#c40001);color:#fff;border-radius:999px;padding:4px 10px;font-size:.74rem;letter-spacing:.06em;text-transform:uppercase}
+.hero-pci .hero-cta{gap:10px}
+.hero-pci .hero-cta .btn{padding:12px 18px;font-size:.9rem}
+.hero-pci .hero-cta .btn-primary{order:-1}
+.hero-pci .hero-cta .btn-outline img{display:none}
+.hero.hero-pci::before{display:none}
+
+/* visual: anéis do logo + as três frentes da PCI */
+.hero-pci-visual{position:relative;aspect-ratio:1/1;max-width:460px;width:100%;justify-self:center}
+.hero-pci-visual::before{content:"";position:absolute;inset:6%;border-radius:50%;
+  background:radial-gradient(circle at 40% 35%,#fff 0%,#fbeeee 55%,#f6dede 100%);
+  box-shadow:0 30px 80px rgba(140,20,20,.16),inset 0 0 0 1px rgba(196,0,1,.08)}
+.hero-pci-visual .aneis{position:absolute;left:50%;top:50%;width:64%;transform:translate(-50%,-50%);filter:drop-shadow(0 14px 22px rgba(84,10,9,.18))}
+.frente{position:absolute;display:flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--border);border-radius:14px;padding:10px 14px;font-weight:700;font-size:.88rem;box-shadow:0 12px 30px rgba(0,0,0,.08);white-space:nowrap}
+.frente i{width:10px;height:10px;border-radius:50%;flex:none}
+.frente-1{left:-6%;top:12%}  .frente-1 i{background:#540a09}
+.frente-2{right:-8%;top:46%} .frente-2 i{background:#b03831}
+.frente-3{left:4%;bottom:6%} .frente-3 i{background:#c8201e}
+.integrada{position:absolute;right:2%;bottom:16%;font-size:.72rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--primary)}
+
+/* ---------- Números ---------- */
+.numeros-pci{padding:10px 0 30px}
+.numeros-grid{display:grid;grid-template-columns:1.3fr repeat(3,1fr);gap:0;border:1px solid var(--border);border-radius:20px;background:#fff;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.04)}
+.numeros-grid>div{padding:28px 26px}
+.numeros-grid>div+div{border-left:1px solid var(--border)}
+.numeros-grid .destaque{background:var(--pci-faixa,#c40001);color:#fff;display:flex;flex-direction:column;justify-content:center;gap:6px}
+.numeros-grid .destaque small{font-size:.72rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;opacity:.85}
+.numeros-grid .destaque strong{font-size:1.15rem;line-height:1.3}
+.numeros-grid .numero strong{display:block;font-size:2.5rem;line-height:1;font-weight:800;
+  background:linear-gradient(90deg,#540a09,#c8201e);-webkit-background-clip:text;background-clip:text;color:transparent;margin-bottom:8px}
+.numeros-grid .numero span{color:var(--text-soft);font-size:.9rem}
+
+/* ---------- Desafios: lista numerada ---------- */
+#solucoes .solutions-grid{grid-template-columns:repeat(2,1fr);gap:0;counter-reset:desafio;border-top:1px solid var(--border)}
+#solucoes .solution-card{counter-increment:desafio;display:grid;grid-template-columns:56px 1fr 44px;grid-template-rows:auto 1fr;column-gap:18px;align-items:start;
+  background:transparent;border:none;border-bottom:1px solid var(--border);border-radius:0;box-shadow:none;padding:30px 22px 30px 4px;transform:none}
+#solucoes .solution-card:nth-child(odd){border-right:1px solid var(--border)}
+#solucoes .solution-card:nth-child(even){padding-left:26px}
+#solucoes .solution-card::before{content:counter(desafio,decimal-leading-zero);grid-row:1/3;font-weight:800;font-size:1.6rem;line-height:1;color:var(--primary);opacity:.9}
+#solucoes .solution-card h3{grid-column:2;font-size:1.15rem;margin-bottom:8px}
+#solucoes .solution-card h3 .card-emoji{display:none}
+#solucoes .solution-card p{grid-column:2;margin:0}
+#solucoes .solution-card .solution-link{grid-column:3;grid-row:1/3;align-self:center;width:44px;height:44px;border-radius:50%;border:1px solid var(--border);display:flex;align-items:center;justify-content:center;font-size:1.1rem;transition:background .2s,color .2s,border-color .2s,transform .2s}
+#solucoes .solution-card:hover{background:rgba(196,0,1,.03);transform:none;box-shadow:none}
+#solucoes .solution-card:hover .solution-link{background:var(--primary);border-color:var(--primary);color:#fff;transform:translateX(3px)}
+#solucoes .solution-card::after{display:none}
+
+/* ---------- Modo noturno ---------- */
+html[data-theme="dark"] .selo-pci,html[data-theme="dark"] .frente,html[data-theme="dark"] .numeros-grid{background:var(--surface);border-color:var(--border);color:var(--text)}
+html[data-theme="dark"] .hero-pci-visual::before{background:radial-gradient(circle at 40% 35%,#2a1216 0%,#1e0d10 60%,#160a0c 100%);box-shadow:0 30px 80px rgba(0,0,0,.5),inset 0 0 0 1px rgba(238,91,98,.15)}
+html[data-theme="dark"] .numeros-grid .numero strong{background:linear-gradient(90deg,#e0484a,#ff7a72);-webkit-background-clip:text;background-clip:text}
+html[data-theme="dark"] #solucoes .solution-card::before,html[data-theme="dark"] .integrada{color:#ee5b62}
+html[data-theme="dark"] #solucoes .solution-card:hover{background:rgba(238,91,98,.05)}
+
+/* ---------- Celular ---------- */
+@media(max-width:900px){
+  .hero.hero-pci{padding:120px 0 60px}
+  .hero-pci-grid{grid-template-columns:1fr;gap:36px}
+  .hero-pci-visual{max-width:340px}
+  .numeros-grid{grid-template-columns:repeat(3,1fr)}
+  .numeros-grid .destaque{grid-column:1/-1}
+  .numeros-grid>div{padding:22px 16px}
+  .numeros-grid>.numero{border-left:none}
+  .numeros-grid>.numero+.numero{border-left:1px solid var(--border)}
+  #solucoes .solutions-grid{grid-template-columns:1fr}
+  #solucoes .solution-card:nth-child(odd){border-right:none}
+  #solucoes .solution-card:nth-child(even){padding-left:4px}
+}
+@media(max-width:520px){
+  .frente{font-size:.78rem;padding:8px 11px}
+  .selo-pci{font-size:.74rem;padding:6px 12px 6px 6px;gap:8px}
+  .selo-pci b{font-size:.66rem;padding:4px 8px}
+  .numeros-grid .numero span{font-size:.78rem}
+  .frente-1{left:-2%} .frente-2{right:-2%}
+  .numeros-grid .numero strong{font-size:1.7rem}
+  #solucoes .solution-card{grid-template-columns:42px 1fr 36px;column-gap:12px}
+  #solucoes .solution-card .solution-link{width:36px;height:36px}
+}
