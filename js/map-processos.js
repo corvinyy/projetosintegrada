@@ -175,11 +175,11 @@ function initLeadForm() {
     const nome = form.querySelector("#cta-nome")?.value.trim() || "";
     const whats = form.querySelector("#cta-whats")?.value.trim() || "";
 
-    const message = `Olá! Meu nome é ${nome}. ${PCI_CONFIG.whatsappDefaultMessage}`;
+    const message = `Olá! Meu nome é ${nome}. ${form.dataset.mensagem || PCI_CONFIG.whatsappDefaultMessage}`;
     const url = `https://wa.me/${PCI_CONFIG.whatsappNumber}?text=${encodeURIComponent(message)}`;
 
     // Conversão do Google Ads (Mapeamento de Processos)
-    if (typeof gtag === "function") {
+    if (typeof gtag === "function" && form.dataset.conversao !== "nao") {
       gtag('event', 'conversion', {'send_to': 'AW-16481631509/5AjWCPfoxswcEJX6hrM9'});
     }
 
