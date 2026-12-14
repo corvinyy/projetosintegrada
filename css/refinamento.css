@@ -50,6 +50,7 @@
   .case-featured{grid-column:1/-1;background:linear-gradient(135deg,#fff 0%,#fff6f6 100%);border-color:rgba(196,0,1,.25)}
   .case-featured .quote{font-size:1.08rem}
   .logo-mono{width:72px;height:72px;border-radius:12px;flex-shrink:0;display:flex;align-items:center;justify-content:center;background:var(--primary);color:#fff;font-weight:800;font-size:1.4rem;letter-spacing:.04em}
+  .case img.logo.logo-full{padding:0;object-fit:cover;background:#0f3b2a}
 
   /* Chamada final */
   .cta-final{max-width:calc(var(--maxw) - 48px);margin:0 auto;position:relative;overflow:hidden;background:linear-gradient(135deg,#9a0001 0%,var(--primary) 60%,#d81b1c 100%);box-shadow:0 24px 60px rgba(196,0,1,.25)}
