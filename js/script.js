@@ -121,17 +121,3 @@ if (scrollBtn) {
     });
 }
 
-/* (HOME) Hero photo carousel */
-(function () {
-    const heroSlides = document.querySelectorAll('#heroCarousel .hero-slide');
-    const heroDots = document.querySelectorAll('#heroCarousel .hero-dot');
-    if (!heroSlides.length) return;
-    let current = 0;
-    function showHero(n) {
-        heroSlides.forEach((s, x) => s.classList.toggle('active', x === n));
-        heroDots.forEach((d, x) => d.classList.toggle('active', x === n));
-        current = n;
-    }
-    heroDots.forEach((d, x) => d.addEventListener('click', () => showHero(x)));
-    setInterval(() => showHero((current + 1) % heroSlides.length), 5000);
-})();
