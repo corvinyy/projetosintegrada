@@ -94,3 +94,6 @@ html[data-theme="dark"] :focus-visible{outline-color:#ee5b62}
 html[data-theme="dark"] :is(.eyebrow,.solution-link,.case .author,.section-index,.case-card cite,.politica a,.nav-links a.active,.nav-links a:hover,.servicos-menu a:hover,.main-nav a:hover){color:#ee5b62}
 html[data-theme="dark"] .section--tint{background:#170c0f}
 html[data-theme="dark"] .cta-band{background:#a5121d}
+
+/* Logo do topo branca no modo noturno */
+html[data-theme="dark"] .logo-area img{filter:brightness(0) invert(1)}
