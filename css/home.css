@@ -63,7 +63,7 @@
 
 /* ---------- Modo noturno ---------- */
 html[data-theme="dark"] .selo-pci,html[data-theme="dark"] .frente,html[data-theme="dark"] .numeros-grid{background:var(--surface);border-color:var(--border);color:var(--text)}
-html[data-theme="dark"] .hero-pci-visual::before{background:radial-gradient(circle at 40% 35%,#fbf4f4 0%,#efdfe0 60%,#dfc8ca 100%);box-shadow:0 30px 80px rgba(0,0,0,.5),0 0 60px rgba(238,91,98,.18)}
+html[data-theme="dark"] .hero-pci-visual::before{background:#fff;box-shadow:0 30px 80px rgba(0,0,0,.5),0 0 60px rgba(238,91,98,.18)}
 html[data-theme="dark"] .numeros-grid .numero strong{background:linear-gradient(90deg,#e0484a,#ff7a72);-webkit-background-clip:text;background-clip:text}
 html[data-theme="dark"] #solucoes .solution-card::before,html[data-theme="dark"] .integrada{color:#ee5b62}
 html[data-theme="dark"] #solucoes .solution-card:hover{background:rgba(238,91,98,.05)}
